@@ -1,0 +1,31 @@
+<?xml version="1.0" ?>
+<configuration>
+  <constant>
+    <name>hostname</name>
+    <value>
+      <string>router-01</string>
+    </value>
+  </constant>
+  <constant>
+    <name>ip</name>
+    <value>
+      <string>192.168.1.1</string>
+    </value>
+  </constant>
+  <constant>
+    <name>ports</name>
+    <value>
+      <array>
+        <number>80</number>
+        <number>443</number>
+        <number>22</number>
+      </array>
+    </value>
+  </constant>
+  <constant>
+    <name>timeout</name>
+    <value>
+      <number>30.5</number>
+    </value>
+  </constant>
+</configuration>

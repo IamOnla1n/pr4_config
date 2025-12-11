@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<configuration>
+  <constant>
+    <name>x</name>
+    <value>
+      <number>10</number>
+    </value>
+  </constant>
+  <constant>
+    <name>name</name>
+    <value>
+      <string>Test</string>
+    </value>
+  </constant>
+  <constant>
+    <name>arr</name>
+    <value>
+      <array>
+        <number>1</number>
+        <number>2</number>
+        <number>3</number>
+      </array>
+    </value>
+  </constant>
+</configuration>

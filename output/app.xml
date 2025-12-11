@@ -1,0 +1,30 @@
+<?xml version="1.0" ?>
+<configuration>
+  <constant>
+    <name>name</name>
+    <value>
+      <string>MyApp</string>
+    </value>
+  </constant>
+  <constant>
+    <name>version</name>
+    <value>
+      <number>1.0</number>
+    </value>
+  </constant>
+  <constant>
+    <name>debug_mode</name>
+    <value>
+      <boolean>false</boolean>
+    </value>
+  </constant>
+  <constant>
+    <name>settings</name>
+    <value>
+      <array>
+        <string>debug</string>
+        <string>logging</string>
+      </array>
+    </value>
+  </constant>
+</configuration>

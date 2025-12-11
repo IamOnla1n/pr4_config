@@ -1,0 +1,51 @@
+<?xml version="1.0" ?>
+<configuration>
+  <constant>
+    <name>integer</name>
+    <value>
+      <number>42</number>
+    </value>
+  </constant>
+  <constant>
+    <name>float_number</name>
+    <value>
+      <number>3.14159</number>
+    </value>
+  </constant>
+  <constant>
+    <name>text</name>
+    <value>
+      <string>Hello World</string>
+    </value>
+  </constant>
+  <constant>
+    <name>flag_true</name>
+    <value>
+      <boolean>true</boolean>
+    </value>
+  </constant>
+  <constant>
+    <name>flag_false</name>
+    <value>
+      <boolean>false</boolean>
+    </value>
+  </constant>
+  <constant>
+    <name>numbers</name>
+    <value>
+      <array>
+        <number>1</number>
+        <number>2</number>
+        <number>3</number>
+        <number>4</number>
+        <number>5</number>
+      </array>
+    </value>
+  </constant>
+  <constant>
+    <name>empty_array</name>
+    <value>
+      <array/>
+    </value>
+  </constant>
+</configuration>
